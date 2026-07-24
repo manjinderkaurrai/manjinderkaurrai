@@ -33,7 +33,7 @@ class ManjinderKaur:
 ```
 
 <div align="center">
-<img src="https://camo.githubusercontent.com/c301ef462a8624ce60dba1b12fe2ec52cf1b7babf89c5473cc3562c9b1d28684/68747470733a2f2f6d656469612e74656e6f722e636f6d2f773341504c6b4d75545830414141414d2f636f6d70757465722d776f726b2e676966" width="380">
+<img src="https://camo.githubusercontent.com/c301ef462a8624ce60dba1b12fe2ec52cf1b7babf89c5473cc3562c9b1d28684/68747470733a2f2f6d656469612e74656e6f722e636f6d2f773341504c6b4d75545830414141414d2f636f6d70757465722d776f726b2e676966" width="240">
 </div>
 
 ---
@@ -129,10 +129,10 @@ Always exploring new ideas at the intersection of **data, AI, and web developmen
 
 | Qualification | Institution | Duration |
 |---|---|---|
-| 🎓 M.Sc. Computer Science (Data Science) | NIELIT Ropar | Jul 2023 – May 2025 |
-| 📜 Work Based Learning (WBL) — 6-Month Certification | NIELIT Ropar | Aug 2025 – Feb 2026 |
+| 🎓 M.Sc. Computer Science (Data Science) | NIELIT Ropar |
+| 📜 Work Based Learning (WBL) — 6-Month Certification | NIELIT Ropar |
 | 🐍 Python Programming Certification | CodeChef | Feb 2025 |
-| 🎓 Bachelor of Computer Applications (BCA) | Government College, Ropar | Jul 2020 – May 2023 |
+| 🎓 Bachelor of Computer Applications (BCA) | Government College, Ropar |
 
 ---
 
