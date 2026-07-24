@@ -4,7 +4,7 @@
 
 # Hi there, I'm Manjinder Kaur
 
-### 🎯 M.Sc. Computer Science (Data Science) | Python & ML Enthusiast | Full-Stack Developer
+### Augmented reality and Virtual Reality (ARVR) | Python & ML Enthusiast 
 <br><br/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&width=600&lines=Data+Science+%7C+Machine+Learning+%7C+NLP;Building+AI-Powered+Web+Applications;Turning+Data+Into+Decisions+%F0%9F%93%8A" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=immanjinder-kaur&color=6A5ACD&style=for-the-badge" alt="Profile Views" />
@@ -28,7 +28,7 @@ class ManjinderKaur:
     def __init__(self):
         self.role = "Data Science Graduate"
         self.focus = ["Machine Learning", "NLP", "Generative AI", "Full-Stack Development"]
-        self.currently_learning = "Advanced Deep Learning & Applied AI"
+        self.currently_learning = "Augmented reality and Virtual Reality (ARVR)"
         self.fun_fact = "I love turning raw data into meaningful stories 📊"
 ```
 
